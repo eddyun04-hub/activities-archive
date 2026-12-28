@@ -1,0 +1,20 @@
+# 민감 정보 및 인증키 (절대 업로드 금지)
+.env
+*.pem
+*.key
+secrets.*
+config.local.*
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Office 임시 파일 및 OS 캐시
+~$*.pptx
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db
