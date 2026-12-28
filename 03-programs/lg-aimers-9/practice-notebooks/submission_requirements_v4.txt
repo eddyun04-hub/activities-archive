@@ -1,0 +1,4 @@
+# No additional packages are installed.
+# The model was trained and tested against the competition image's preinstalled
+# Python 3.11 packages: numpy 1.26.4, scipy 1.15.3, pandas 2.0.3,
+# scikit-learn 1.8.0, and joblib 1.5.3.
